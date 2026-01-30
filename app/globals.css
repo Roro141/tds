@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* ============================================
+   🎨 CSS VARIABLES - EDIT THESE FOR QUICK CHANGES
+   These are used throughout the site
+   ============================================ */
+:root {
+  /* Primary brand color (blue-gray from logo) */
+  --color-primary: #A5B8D0;
+  --color-primary-dark: #617394;
+  
+  /* Accent color (coral/red from logo) */
+  --color-accent: #E8706E;
+  
+  /* Text colors */
+  --color-ink: #3D2314;
+  --color-muted: #5D4037;
+  
+  /* Background colors */
+  --color-offwhite: #fce5e5;
+  --color-cream: #FAFAFA;
+  
+  /* Fonts - these match what's loaded in layout.tsx */
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-source: 'Source Sans 3', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-source);
+  color: var(--color-ink);
+  background-color: var(--color-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+}
+
+/* Custom selection colors */
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-ink);
+}
+
+/* Smooth focus styles */
+:focus-visible {
+  outline: 2px solid var(--color-primary-dark);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-offwhite);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Section styling */
+section {
+  position: relative;
+}
+
+/* Card base styles */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}

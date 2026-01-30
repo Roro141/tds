@@ -1,0 +1,141 @@
+[00:00:03.362] Server  LOG     ✓ Ready in 2.3s
+[00:00:06.450] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.377] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.560] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <head>
+                          <body
+                            className="bg-cream text-ink antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1270.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:00:08.561] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/team" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <head>
+                          <body
+                            className="bg-cream text-ink antialiased"
+-                           data-new-gr-c-s-check-loaded="14.1270.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:00:09.312] Browser WARN    Image with src "/images/logo.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:27.220] Browser WARN    Image with src "/images/logo.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:38.302] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:01:26.158] Server  LOG     ✓ Compiled in 231ms
+[00:01:26.261] Browser ERROR   ./app/membership/page.tsx:117:15
+Parsing ecmascript source code failed
+  115 |             </a>
+  116 |           </motion.div>
+> 117 |         </div>
+      |               ^
+> 118 |       </section>
+      | ^^^^^^^
+  119 |
+  120 |       {/* Why Join Section - SSB Style with cards */}
+  121 |       <section className="py-24 bg-offwhite">
+
+Expected '</', got 'jsx text'
+[00:01:26.269] Browser ERROR   ./app/membership/page.tsx:117:15
+Parsing ecmascript source code failed
+  115 |             </a>
+  116 |           </motion.div>
+> 117 |         </div>
+      |               ^
+> 118 |       </section>
+      | ^^^^^^^
+  119 |
+  120 |       {/* Why Join Section - SSB Style with cards */}
+  121 |       <section className="py-24 bg-offwhite">
+
+Expected '</', got 'jsx text'
+[00:01:26.711] Server  LOG     ✓ Compiled in 307ms
+[00:01:26.851] Browser ERROR   ./app/membership/page.tsx:117:15
+Parsing ecmascript source code failed
+  115 |             </a>
+  116 |           </motion.div>
+> 117 |         </div>
+      |               ^
+> 118 |       </section>
+      | ^^^^^^^
+  119 |
+  120 |       {/* Why Join Section - SSB Style with cards */}
+  121 |       <section className="py-24 bg-offwhite">
+
+Expected '</', got 'jsx text'
+[00:01:43.305] Server  LOG     ✓ Compiled in 160ms
+[00:01:48.476] Server  LOG     ✓ Compiled in 149ms
+[00:01:48.714] Server  LOG     ✓ Compiled in 144ms
+[00:01:51.570] Server  LOG     ✓ Compiled in 149ms
+[00:01:55.003] Server  LOG     ✓ Compiled in 149ms
+[00:04:29.794] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:07:04.480] Server  LOG     ✓ Compiled in 127ms
+[00:07:13.410] Server  LOG     ✓ Compiled in 78ms
+[00:07:27.376] Server  LOG     ✓ Compiled in 66ms
+[00:07:28.579] Server  LOG     ✓ Compiled in 43ms
+[00:07:29.634] Server  LOG     ✓ Compiled in 65ms
+[00:07:32.124] Server  LOG     ✓ Compiled in 44ms
+[00:07:32.763] Server  LOG     ✓ Compiled in 58ms
+[00:07:34.250] Server  LOG     ✓ Compiled in 51ms
